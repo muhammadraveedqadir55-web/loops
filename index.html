@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:wght@300&display=swap"
+      rel="stylesheet"
+    />
+    <script src="js/script.js" defer></script>
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Loopstudios</title>
+        <style>
+      body {
+        font-family: "Poppins", "Roboto", sans-serif;
+      }
+      h1, h2, h3, h4, h5, h6 {
+        font-family: "Poppins", sans-serif;
+        font-weight: 600;
+      }
+      p, a, button {
+        font-family: "Roboto", sans-serif;
+      }
+    
+  /* Custom vertical flip for Tailwind */
+  .hover\:rotate-x-180:hover {
+    transform: rotateX(180deg);
+  }
+</style>
+
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <section id="hero">
+      <!-- Hero Container -->
+      <div class="container max-w-6xl mx-auto px-6 py-12">
+        <!-- Menu/Logo Container -->
+        <nav class="flex items-center justify-between font-bold text-white">
+          <!-- Logo -->
+          <img src="images/logo.svg" alt="" />
+          <!-- Menu -->
+          <div class="hidden h-10 font-alata md:flex md:space-x-8 font-poppins">
+            <div class="group">
+              <a href="#">About</a>
+              <div
+                class="mx-2 group-hover:border-b group-hover:border-blue-50"
+              ></div>
+            </div>
+            <div class="group">
+              <a href="#">Careers</a>
+              <div
+                class="mx-2 group-hover:border-b group-hover:border-blue-50"
+              ></div>
+            </div>
+            <div class="group">
+              <a href="#">Events</a>
+              <div
+                class="mx-2 group-hover:border-b group-hover:border-blue-50"
+              ></div>
+            </div>
+            <div class="group">
+              <a href="#">Products</a>
+              <div
+                class="mx-2 group-hover:border-b group-hover:border-blue-50"
+              ></div>
+            </div>
+            <div class="group">
+              <a href="#">Support</a>
+              <div
+                class="mx-2 group-hover:border-b group-hover:border-blue-50"
+              ></div>
+            </div>
+          </div>
+          <!-- Hamburger Button -->
+          <div class="md:hidden">
+            <button
+              id="menu-btn"
+              type="button"
+              class="z-40 block hamburger md:hidden focus:outline-none"
+            >
+          
+          </div>
+        </nav>
+
+   
+
+        <div
+         class="max-w-lg mt-32 mb-32 p-4 font-sans text-4xl text-white uppercase border-2 md:p-10 md:m-32 md:mx-auto md:text-6xl text-center font-poppins">
+        
+          Impressive Experiences That Deliver
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Section -->
+    <section id="feature">
+      <!-- Feature Container -->
+     <!-- Container -->
+<div class="container mx-auto my-32 px-6 max-w-6xl">
+  <!-- Flex Row (text left, image right) -->
+  <div class="flex flex-col md:flex-row items-center gap-10">
+    
+    <!-- Text Section -->
+  <div class="w-full md:w-1/2">
+  <h2 class="text-3xl md:text-5xl font-bold uppercase text-gray-900 mb-6 font-poppins">
+    The leader in interactive VR
+  </h2>
+
+  <!-- Short visible text -->
+  <p class="text-gray-700 leading-relaxed mb-6 font-poppins">
+    Founded in 2011, Loopstudios has been producing world-class virtual
+    reality projects for some of the best companies around the globe.
+    Our award-winning creations have transformed businesses through
+    digital experiences that bind to their brand.
+  </p>
+
+  <!-- Hidden extra text -->
+  <p id="moreText" class="hidden text-gray-700 leading-relaxed mb-6">
+    Over the years, we’ve expanded our expertise to include interactive 3D environments, augmented reality, and immersive brand storytelling.
+    With a passionate team of designers, developers, and strategists, we craft digital journeys that engage audiences and drive meaningful impact.
+    At Loopstudios, innovation is at the heart of everything we do — from concept to completion, we push the boundaries of technology to create experiences that inspire, connect, and leave a lasting impression.
+  </p>
+
+  <!-- Read More Button -->
+  <button
+    id="readMoreBtn"
+    class="inline-block bg-black text-white px-6 py-3 rounded-lg shadow-md hover:bg-gray-800 transition duration-300"
+  >
+    Read More
+  </button>
+</div>
+
+   <div class="w-full md:w-1/2 ">
+            <img
+              src="images/desktop/image-interactive.jpg"
+              alt="Interactive VR"
+              class="w-md h-200 rounded-lg shadow-lg object-cover transition-transform duration-700 hover:scale-105 hover:rotate-x180"
+            />
+          </div>
+  </div>
+</div>
+
+    </section>
+
+    <!-- Creations Section -->
+    <section id="creations">
+      <!-- Creations Container -->
+      <div class="container max-w-6xl mx-auto my-32 px-6 text-gray-900 md:px-0">
+        <!-- Creations Header -->
+        <div class="flex justify-center mb-20 md:justify-between">
+          <h2 class="text-4xl text-center uppercase md:text-left md:text-5xl">
+            Our Creations
+          </h2>
+
+          <button class="hidden btn md:block">See All</button>
+        </div>
+
+        <!-- Items Container -->
+        <div class="item-container">
+          <!-- Item 1 -->
+          <div class="group item">
+            <!-- Desktop Image -->
+            <img
+              src="images/desktop/image-deep-earth.jpg"
+              alt=""
+            class="hidden w-full duration-100 md:block group-hover:scale-110"
+
+            />
+            <!-- Mobile Image -->
+            <img
+              src="images/mobile/image-deep-earth.jpg"
+              alt=""
+              class="w-full md:hidden"
+            />
+            <!-- Item Gradient -->
+            <div class="item-gradient"></div>
+            <!-- Item Text -->
+            <h5>Deep Earth</h5>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="group item">
+            <!-- Desktop Image -->
+            <img
+              src="images/desktop/image-night-arcade.jpg"
+              alt=""
+              class="hidden w-full duration-200 md:block group-hover:scale-110"
+            />
+            <!-- Mobile Image -->
+            <img
+              src="images/mobile/image-night-arcade.jpg"
+              alt=""
+              class="w-full md:hidden"
+            />
+            <!-- Item Gradient -->
+            <div class="item-gradient"></div>
+            <!-- Item Text -->
+            <h5>Night Arcade</h5>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="group item">
+            <!-- Desktop Image -->
+            <img
+              src="images/desktop/image-soccer-team.jpg"
+              alt=""
+              class="hidden w-full duration-200 md:block group-hover:scale-110"
+            />
+            <!-- Mobile Image -->
+            <img
+              src="images/mobile/image-soccer-team.jpg"
+              alt=""
+              class="w-full md:hidden"
+            />
+            <!-- Item Gradient -->
+            <div class="item-gradient"></div>
+            <!-- Item Text -->
+            <h5>Soccer Team VR</h5>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="group item">
+            <!-- Desktop Image -->
+            <img
+              src="images/desktop/image-grid.jpg"
+              alt=""
+              class="hidden w-full duration-200 md:block group-hover:scale-110"
+            />
+            <!-- Mobile Image -->
+            <img
+              src="images/mobile/image-grid.jpg"
+              alt=""
+              class="w-full md:hidden"
+            />
+            <!-- Item Gradient -->
+            <div class="item-gradient"></div>
+            <!-- Item Text -->
+            <h5>The Grid</h5>
+          </div>
+        </div>
+
+        <!-- Item Container 2 -->
+        <div class="item-container mt-10">
+          <!-- Item 1 -->
+          <div class="group item">
+            <!-- Desktop Image -->
+            <img
+              src="images/desktop/image-from-above.jpg"
+              alt=""
+              class="hidden w-full duration-200 md:block group-hover:scale-110"
+            />
+            <!-- Mobile Image -->
+            <img
+              src="images/mobile/image-from-above.jpg"
+              alt=""
+              class="w-full md:hidden"
+            />
+            <!-- Item Gradient -->
+            <div class="item-gradient"></div>
+            <!-- Item Text -->
+            <h5>From Up Above VR</h5>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="group item">
+            <!-- Desktop Image -->
+            <img
+              src="images/desktop/image-pocket-borealis.jpg"
+              alt=""
+              class="hidden w-full duration-200 md:block group-hover:scale-110"
+            />
+            <!-- Mobile Image -->
+            <img
+              src="images/mobile/image-pocket-borealis.jpg"
+              alt=""
+              class="w-full md:hidden"
+            />
+            <!-- Item Gradient -->
+            <div class="item-gradient"></div>
+            <!-- Item Text -->
+            <h5>Pocket Borealis</h5>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="group item">
+            <!-- Desktop Image -->
+            <img
+              src="images/desktop/image-curiosity.jpg"
+              alt=""
+              class="hidden w-full duration-200 md:block group-hover:scale-110"
+            />
+            <!-- Mobile Image -->
+            <img
+              src="images/mobile/image-curiosity.jpg"
+              alt=""
+              class="w-full md:hidden"
+            />
+            <!-- Item Gradient -->
+            <div class="item-gradient"></div>
+            <!-- Item Text -->
+            <h5>The Curiosity</h5>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="group item">
+            <!-- Desktop Image -->
+            <img
+              src="images/desktop/image-fisheye.jpg"
+              alt=""
+              class="hidden w-full duration-200 md:block group-hover:scale-900"
+            />
+            <!-- Mobile Image -->
+            <img
+              src="images/mobile/image-fisheye.jpg"
+              alt=""
+              class="w-full md:hidden"
+            />
+            <!-- Item Gradient -->
+            <div class="item-gradient"></div>
+            <!-- Item Text -->
+            <h5>Make It Fisheye</h5>
+          </div>
+        </div>
+        <!-- Bottom Button Container -->
+        <div class="flex justify-center mt-10 md:hidden">
+          <button class="btn w-full md:hidden">See All</button>
+        </div>
+      </div>
+    </section>
+  <!-- Footer -->
+    <footer class="bg-black text-white">
+      <div class="container max-w-6xl py-10 mx-auto">
+        <div
+          class="flex flex-col items-center space-y-6 md:flex-row md:justify-between md:space-y-0"
+        >
+          <!-- Left: Logo & Links -->
+          <div class="flex flex-col items-center md:items-start space-y-6">
+            <img src="images/logo.svg" alt="Logo" class="w-40" />
+
+            <div class="flex flex-col md:flex-row md:space-x-6 items-center">
+              <a href="#">About</a>
+              <a href="#">Careers</a>
+              <a href="#">Events</a>
+              <a href="#">Products</a>
+              <a href="#">Support</a>
+
+              <!-- Social icons beside links -->
+              <div class="flex space-x-4 ml-4">
+                <a href="#"><img src="images/icon-facebook.svg" class="h-6" /></a>
+                <a href="#"><img src="images/icon-twitter.svg" class="h-6" /></a>
+                <a href="#"><img src="images/icon-pinterest.svg" class="h-6" /></a>
+                <a href="#"><img src="images/icon-instagram.svg" class="h-6" /></a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Copyright -->
+          <div class="text-center md:text-right mt-6 md:mt-0">
+            &copy; 2022 Loopstudios. All Rights Reserved
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+  const readMoreBtn = document.getElementById("readMoreBtn");
+  const moreText = document.getElementById("moreText");
+
+  readMoreBtn.addEventListener("click", () => {
+    moreText.classList.toggle("hidden");
+    if (moreText.classList.contains("hidden")) {
+      readMoreBtn.textContent = "Read More";
+    } else {
+      readMoreBtn.textContent = "Read Less";
+    }
+  });
+</script>
+
+  </body>
+</html>
+
